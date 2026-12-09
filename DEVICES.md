@@ -95,6 +95,7 @@
 - Semptec ZX7007 infrared heater
 - Sichler ZX-7655/ZX-7656 hybrid infrared convection heater
 - SolAire Vitra S2 panel heater
+- SPD06-15KW space heater
 - Sonnenkonig Eco 700 IR panel heater (probably also other Eco/Elegance series heaters)
 - Starlight EF-STAR30 electric fireplace
 - Sunred Smart Triangle Dark patio wall heater
